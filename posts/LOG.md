@@ -1,0 +1,5 @@
+# Log postów
+
+NNN | data publikacji (Europe/Warsaw) | seria | tytuł
+--- | --- | --- | ---
+001 | 2026-12-09 10:00 | Gdzie pęka zadanie | To nie lenistwo. Zadanie pęka w jednym konkretnym miejscu.

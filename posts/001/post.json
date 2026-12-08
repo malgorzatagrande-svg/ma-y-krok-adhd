@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "ADHD w pracy", "circle": true, "title": "To nie lenistwo.\nZadanie pęka w jednym konkretnym miejscu.", "size": 74},
+  {"kicker": "Zamiast", "title": "„Znowu nic nie zrobiłem”", "size": 70, "body": "zapytaj spokojnie:\ngdzie dokładnie to się zatrzymało?", "note": "Ogólna ocena siebie nic nie naprawia. Konkretne miejsce – już tak."},
+  {"kicker": "Droga zadania · część 1", "list": [["1", "Usłyszeć zadanie"], ["2", "Zrozumieć, co znaczy „gotowe”"], ["3", "Zapisać je poza głową"], ["4", "Ustalić, kiedy się nim zająć"], ["5", "Zacząć"]]},
+  {"kicker": "Droga zadania · część 2", "list": [["6", "Utrzymać uwagę mimo rozpraszaczy"], ["7", "Skończyć, a nie tylko prawie skończyć"], ["8", "Oddać komuś lub wysłać"], ["9", "Sprawdzić, co dalej"]]},
+  {"kicker": "Co z tym zrobić", "title": "Znajdź pierwszy punkt, w którym się zatrzymało.", "size": 66, "body": "Tam wystarczy jedna mała zmiana na 7 dni. Nie cała rewolucja.", "note": "Np. pęka na 2? Zawsze dopytaj: „po czym poznam, że to gotowe?”"},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Gdzie najczęściej pęka u Ciebie?", "size": 76, "body": "Napisz numer w komentarzu.\nZapisz post na następne trudne zadanie.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
