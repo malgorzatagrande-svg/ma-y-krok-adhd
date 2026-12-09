@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "ADHD w pracy", "circle": true, "title": "Twoje szybkie „tak”\nto jutrzejszy pożar.", "size": 74},
+  {"kicker": "Znasz to?", "title": "„Jasne, zrobię do piątku”", "size": 70, "body": "Powiedziane w sekundę.\nZanim wiesz, ile to pracy i co jeszcze masz na głowie.", "note": "To nie brak odpowiedzialności. To odruch, który da się spowolnić."},
+  {"kicker": "Zamiast od razu „tak”", "title": "Zrób pauzę.\nJedno zdanie wystarczy:", "size": 66, "body": "„Sprawdzę zakres i moje obecne zadania. Wrócę z terminem do 14:00.”", "note": "Nie odmawiasz. Kupujesz sobie chwilę na sprawdzenie."},
+  {"kicker": "W tej pauzie sprawdź", "list": [["1", "Zakres: co ma powstać i co znaczy „gotowe”?"], ["2", "Zasoby: czego potrzebuję i od kogo to zależy?"], ["3", "Termin: ile to realnie potrwa, z poprawkami?"]]},
+  {"kicker": "I jeszcze jedno", "title": "Co muszę przesunąć, żeby to zmieścić?", "size": 66, "body": "Każde nowe „tak” zabiera czas czemuś innemu. Lepiej powiedzieć to dziś niż tłumaczyć się w piątek.", "note": "Zobowiązanie po sprawdzeniu jest mniejsze, ale dotrzymane."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Komu najczęściej mówisz „tak” za szybko?", "size": 70, "body": "Napisz w komentarzu.\nZapisz post przed następnym spotkaniem.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
