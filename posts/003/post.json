@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "ADHD w pracy", "circle": true, "title": "Nie czekaj\nna czerwone.", "size": 78},
+  {"kicker": "Znasz to?", "title": "„Jeszcze zdążę”", "size": 72, "body": "Mówisz to w poniedziałek, we wtorek i w środę.\nW czwartek wieczorem już wiesz, że nie zdążysz.", "note": "Problem rzadko pojawia się nagle. Zwykle po prostu długo o nim milczymy."},
+  {"kicker": "Trzy kolory zadania", "list": [["●", "Zielony: wiem, co zrobić, mam dane, termin jest realny."], ["●", "Żółty: brakuje danych, priorytety się gryzą albo termin się chwieje."], ["●", "Czerwony: bez zmiany zakresu, ludzi albo daty nie da się zdążyć."]]},
+  {"kicker": "Sygnał żółty", "title": "Powiedz o ryzyku,\nzanim zrobi się pożar.", "size": 64, "body": "„Widzę ryzyko przy [zadaniu], bo [powód]. Zdążę, jeśli [warunek]. Proponuję [mniejszy zakres / nowy termin / pomoc].”", "note": "Na żółtym masz jeszcze wybór. Na czerwonym zostają tłumaczenia."},
+  {"kicker": "Dlaczego to działa", "title": "Szef nie lubi złych wiadomości w piątek.", "size": 64, "body": "Wczesny sygnał to nie przyznanie się do porażki. To informacja, dzięki której oboje możecie coś zmienić.", "note": "Przewidywalność buduje zaufanie bardziej niż perfekcja."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Które zadanie jest dziś u Ciebie żółte?", "size": 70, "body": "Napisz w komentarzu.\nZapisz post, żeby mieć formułkę pod ręką.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
