@@ -4,3 +4,4 @@ NNN | data publikacji (Europe/Warsaw) | seria | tytuł
 --- | --- | --- | ---
 001 | 2026-12-09 10:00 | Gdzie pęka zadanie | To nie lenistwo. Zadanie pęka w jednym konkretnym miejscu.
 002 | 2026-12-11 10:00 | Pauza przed „tak” | Twoje szybkie „tak” to jutrzejszy pożar.
+003 | 2026-12-13 10:00 | Sygnał żółty | Nie czekaj na czerwone.
