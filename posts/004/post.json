@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "ADHD w pracy", "circle": true, "title": "Kamera,\nnie krytyk.", "size": 78},
+  {"kicker": "Znasz to?", "title": "„Znowu nawaliłem.\nJestem beznadziejny.”", "size": 62, "body": "Taka etykieta brzmi jak prawda, ale niczego nie wyjaśnia.\nI nie podpowiada, co zmienić jutro.", "note": "Krytyk ocenia człowieka. Kamera pokazuje, co się wydarzyło."},
+  {"kicker": "Krytyk czy kamera?", "list": [["×", "„Jestem leniwy.”"], ["✓", "„Raport czekał trzy dni, bo nie wiedziałem, od czego zacząć.”"], ["×", "„Zawsze się spóźniam.”"], ["✓", "„Wyszedłem o 8:40, bo szukałem kluczy.”"]]},
+  {"kicker": "Jak patrzy kamera", "title": "Fakt, wpływ,\npierwszy krok.", "size": 64, "body": "Co dokładnie się stało? Jaki to miało skutek? Co mogę zmienić następnym razem, choćby o jeden mały krok?", "note": "Opis zachowania daje Ci coś, z czym da się pracować."},
+  {"kicker": "Dlaczego to działa", "title": "Etykieta zamyka temat. Opis go otwiera.", "size": 64, "body": "Gdy widzisz konkretny moment, w którym zadanie pękło, możesz go naprawić. Z „jestem beznadziejny” nie da się zrobić planu.", "note": "To działa też w rozmowie z szefem i z zespołem."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Jaką etykietę najczęściej sobie przyklejasz?", "size": 66, "body": "Napisz w komentarzu, jak brzmi w wersji kamery.\nZapisz post na trudniejszy dzień.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
