@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Dla szefa", "circle": true, "title": "Dobre zlecenie\nto połowa\nroboty.", "size": 74},
+  {"kicker": "Znasz to?", "title": "„Przecież mówiłem,\nco ma zrobić.”", "size": 62, "body": "Zadanie wraca za późno albo nie takie, jak trzeba. Łatwo pomyśleć, że pracownik się nie stara.", "note": "Często pęknięcie jest wcześniej: w samym zleceniu."},
+  {"kicker": "Cztery pytania przed zleceniem", "list": [["1", "Rezultat: co ma powstać i co znaczy „gotowe”?"], ["2", "Priorytet: co odłożyć na bok?"], ["3", "Termin: czy jest realny? Czy potrzebny jest etap pośredni?"], ["4", "Kontakt: kiedy sprawdzamy status i jak zgłaszać ryzyko?"]]},
+  {"kicker": "Struktura zamiast kontroli", "title": "Jasność\nzamiast pilnowania.", "size": 64, "body": "Gdy wiadomo, kiedy jest status i jak zgłosić problem, nie musisz dopytywać co godzinę. Pracownik wie, czego się trzymać.", "note": "Standard zostaje ten sam. Zmienia się droga do niego."},
+  {"kicker": "Bonus", "title": "Pomaga\ncałemu zespołowi.", "size": 66, "body": "To nie jest specjalne traktowanie. Jasne zlecenie oszczędza czas każdemu, nie tylko osobie z ADHD.", "note": "Kilka minut na starcie, godziny mniej poprawek."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Którego pytania najczęściej brakuje?", "size": 66, "body": "Napisz w komentarzu, z której strony biurka patrzysz.\nZapisz post przed kolejnym zleceniem.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
