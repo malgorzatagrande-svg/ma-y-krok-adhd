@@ -7,3 +7,4 @@ NNN | data publikacji (Europe/Warsaw) | seria | tytuł
 003 | 2026-12-13 10:00 | Sygnał żółty | Nie czekaj na czerwone.
 004 | 2026-12-15 10:00 | Kamera, nie krytyk | Kamera, nie krytyk.
 005 | 2026-12-17 10:00 | Dla szefa | Dobre zlecenie to połowa roboty.
+006 | 2026-12-19 10:00 | Impulsywność bez etykiet | Wysłałem, zanim pomyślałem.
