@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Impulsywność bez etykiet", "circle": true, "title": "Wysłałem,\nzanim\npomyślałem.", "size": 74},
+  {"kicker": "Znasz to?", "title": "Mail wysłany\nw trzy sekundy.", "size": 62, "body": "Ostra odpowiedź na spotkaniu, decyzja podjęta w biegu, „tak” bez sprawdzenia kalendarza. Potem wstyd i tłumaczenie się.", "note": "To nie słaby charakter. To bardzo krótka droga od bodźca do reakcji."},
+  {"kicker": "Rozłóż to na trzy części", "list": [["A", "Wyzwalacz: co działo się tuż przed? Ton wiadomości, presja czasu, zmęczenie."], ["B", "Reakcja: co dokładnie zrobiłem? Opis jak z kamery, bez ocen."], ["C", "Skutek: co wydarzyło się potem, dla mnie i dla innych?"]], "note": "Gdy widzisz wzór, wiesz, gdzie wstawić pauzę."},
+  {"kicker": "Pauza", "title": "Jedna przerwa\nzmienia wynik.", "size": 64, "body": "Nie musisz tłumić emocji. Wystarczy chwila między impulsem a działaniem: trzy oddechy, wstanie od biurka, mail zapisany jako wersja robocza.", "note": "Pauza to umiejętność. Rośnie z treningiem."},
+  {"kicker": "Szybka kontrola przed wysłaniem", "list": [["1", "Czy to naprawdę musi wyjść teraz?"], ["2", "Jak przeczyta to druga strona?"], ["3", "Czy za godzinę też bym to wysłał?"]], "note": "Trzy pytania, pół minuty. Tyle zwykle wystarczy."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Gdzie impuls wygrywa\nu Ciebie najczęściej?", "size": 64, "body": "Napisz w komentarzu: mail, spotkanie czy decyzja?\nZapisz post na trudniejszy dzień.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
