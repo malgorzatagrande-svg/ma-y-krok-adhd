@@ -14,7 +14,15 @@ Uruchamiany codziennie przez zaplanowane zadanie. Kroki:
    (materiały innych autorów, m.in. PsychoMEDIC). Ton: spokojny, konkretny, bez oceniania.
    Do czytelnika w formie męskiej („zrobiłem”, „jesteś zmęczony”). Bez obietnic medycznych.
 4. **Grafika.** Karuzela 6 slajdów, `post.json` w formacie jak `posts/001/post.json`
-   (slajd 1 z `circle`, ostatni `dark` z CTA: komentarz/zapis/obserwuj).
+   (slajd 1 = okładka, ostatni `dark` z CTA: komentarz/zapis/obserwuj).
+   **Każdy post wygląda inaczej:** `render.py` sam dobiera paletę (sage, terracotta,
+   fjord, birch, clay), kompozycję okładki (circle, arch, block, steps, split, frame),
+   styl list i układ slajdów wewnętrznych na podstawie numeru posta NNN.
+   Nie ustawiaj `"style"` ręcznie, chyba że kolejny post wyszedłby za podobny do poprzedniego
+   (wtedy np. `"style": {"palette": "fjord", "cover": "arch", "lists": "cards"}`).
+   Tytuł okładki: krótki haczyk, max ~6–8 słów. 1–2 kluczowe słowa w gwiazdkach
+   (`"Nie czekaj na *czerwone.*"`) dostają kolor akcentu. Nie nadużywaj.
+   Okładka ma automatycznie „przesuń →”, pozostałe slajdy kropki postępu.
    Render: `python3 template/render.py posts/NNN/post.json posts/NNN`.
    Obejrzyj każdy slajd (tekst nie może wychodzić poza kadr ani nachodzić na stopkę).
    Podpis w `posts/NNN/caption.txt` (hook, 3–4 krótkie akapity, CTA, 8–10 hashtagów PL).
