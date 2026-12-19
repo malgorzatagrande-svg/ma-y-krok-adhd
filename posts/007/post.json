@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "RESET", "circle": true, "title": "Wybiło mnie.\nCo teraz?", "size": 74},
+  {"kicker": "Znasz to?", "title": "Jedno pytanie\nna czacie.", "size": 62, "body": "Odpisałem, zerknąłem na maila, potem jeszcze na kalendarz. Po dwudziestu minutach patrzę na raport i nie pamiętam, gdzie skończyłem.", "note": "To nie brak ambicji. Każde przełączenie kosztuje uwagę, a przy ADHD powrót bywa droższy."},
+  {"kicker": "Budżet przełączeń", "list": [["1", "Policz przez jeden dzień, ile razy zmieniasz zadanie. Bez oceniania, tylko kreska na kartce."], ["2", "Zobacz, co przerywa cię najczęściej: ludzie, powiadomienia czy własne myśli."], ["3", "Ustal jedną zmianę na ten tydzień, na przykład czat sprawdzany co godzinę."]], "note": "Mniej przełączeń to mniej powrotów."},
+  {"kicker": "Zanim odejdziesz", "title": "Zostaw sobie\nślad.", "size": 64, "body": "Gdy coś cię odciąga, zapisz jedno zdanie: co robiłem i jaki jest następny ruch. Na przykład: „sprawdzam tabelę 3, potem wykres”.", "note": "Pół minuty teraz oszczędza kwadrans szukania później."},
+  {"kicker": "RESET w pięciu krokach", "list": [["R", "Rozpoznaj: wybiło mnie."], ["E", "Ewakuuj rozpraszacz: zamknij kartę, wycisz telefon."], ["S", "Sprawdź ślad: co było ostatnie?"], ["E", "Ekstra mały krok: co zrobię w 2 minuty?"], ["T", "Teraz: zacznij od tego kroku."]], "note": "Bez wyrzutów. Powrót to też umiejętność."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Co wybija cię\nnajczęściej?", "size": 64, "body": "Napisz w komentarzu: ludzie, powiadomienia czy własne myśli?\nZapisz post na rozproszony dzień.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
