@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Mapa tarcia", "circle": true, "title": "Nie „ja”.\nGdzie trze?", "size": 74},
+  {"kicker": "Znasz to?", "title": "Znowu nie\nzdążyłem.", "size": 62, "body": "Pierwsza myśl: coś jest ze mną nie tak. Tylko że takie zdanie niczego nie zmienia. Nie wskazuje, co poprawić jutro rano.", "note": "Zamiast oceniać siebie, poszukaj miejsca, w którym praca stawia opór."},
+  {"kicker": "Cztery poziomy tarcia", "list": [["1", "Ja: zmęczenie, uwaga, nastrój tego dnia."], ["2", "Otoczenie: hałas, open space, dziesięć otwartych kart."], ["3", "Zadanie: niejasny cel, brak danych, nikt nie powiedział, co znaczy „gotowe”."], ["4", "Firma: zmienne priorytety, decyzje w zawieszeniu."]], "note": "Opór rzadko siedzi tylko w tobie."},
+  {"kicker": "Pytanie odwrotne", "title": "Kiedy\nsię udało?", "size": 64, "body": "Przypomnij sobie podobne zadanie, które poszło gładko. Co wtedy było inaczej? Jasny termin, cisza rano, ktoś, z kim omówiłeś plan?", "note": "Twoje dobre dni to gotowa instrukcja."},
+  {"kicker": "Najmniejsza zmiana", "list": [["1", "Wybierz jeden poziom, na którym trze najmocniej."], ["2", "Zaplanuj jedną małą zmianę, na przykład słuchawki od 9 do 11."], ["3", "Testuj ją przez 7 dni i zapisz, co się dzieje."]], "note": "To eksperyment, nie postanowienie. Może nie zadziałać i to też jest wynik."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Gdzie trze\nu ciebie?", "size": 64, "body": "Napisz w komentarzu: ja, otoczenie, zadanie czy firma?\nZapisz post na trudniejszy tydzień.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
