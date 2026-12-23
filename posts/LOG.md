@@ -10,3 +10,4 @@ NNN | data publikacji (Europe/Warsaw) | seria | tytuł
 006 | 2026-12-19 10:00 | Impulsywność bez etykiet | Wysłałem, zanim pomyślałem.
 007 | 2026-12-21 10:00 | RESET | Wybiło mnie. Co teraz?
 008 | 2026-12-23 10:00 | Mapa tarcia | Nie „ja”. Gdzie trze?
+009 | 2026-12-25 10:00 | Kontrakt przewidywalności | Ustalcie zasady, zanim zacznie się palić.
