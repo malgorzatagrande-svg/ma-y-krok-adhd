@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Dwie pętle", "circle": true, "title": "Zaufanie znika\npo cichu.\nWraca tak samo.", "size": 74},
+  {"kicker": "Znasz to?", "title": "Milczę, bo jeszcze\nto nadrobię.", "size": 62, "body": "Mija dzień, potem drugi. Im dłużej nic nie mówisz, tym trudniej napisać pierwszą wiadomość.", "note": "To nie zła wola. To pętla, która sama się nakręca."},
+  {"kicker": "Pętla utraty zaufania", "list": [["1", "Zadanie jest niejasne, ale mówisz szybkie „tak”."], ["2", "Coś się opóźnia, a ty nikogo nie uprzedzasz."], ["3", "Szef zaczyna sprawdzać częściej."], ["4", "Pojawia się wstyd, więc ukrywasz jeszcze więcej."]], "note": "I od początku, tylko mocniej."},
+  {"kicker": "Pętla przewidywalności", "list": [["1", "Wiesz, co ma powstać i co znaczy „gotowe”."], ["2", "Sprawdzasz swój czas, dopiero potem podajesz termin."], ["3", "Po drodze są krótkie punkty kontrolne."], ["4", "O ryzyku mówisz wcześnie i razem decydujecie, co dalej."]], "note": "Opóźnienia nadal się zdarzają. Przestają być niespodzianką."},
+  {"kicker": "Jak zmienić pętlę", "title": "Wystarczy jedna\nwiadomość.", "size": 64, "body": "„Zadanie się opóźnia. Mam gotowe [to], brakuje [tego]. Nowy realny termin to [data]. Pasuje, czy zmieniamy zakres?”", "note": "Możesz ją wysłać także wtedy, gdy milczysz już od tygodnia."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "W którym miejscu\nnajczęściej milkniesz?", "size": 64, "body": "Napisz w komentarzu: na starcie, w połowie czy tuż przed terminem?\nZapisz post razem z gotową wiadomością.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
