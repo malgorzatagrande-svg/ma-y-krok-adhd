@@ -11,3 +11,4 @@ NNN | data publikacji (Europe/Warsaw) | seria | tytuł
 007 | 2026-12-21 10:00 | RESET | Wybiło mnie. Co teraz?
 008 | 2026-12-23 10:00 | Mapa tarcia | Nie „ja”. Gdzie trze?
 009 | 2026-12-25 10:00 | Kontrakt przewidywalności | Ustalcie zasady, zanim zacznie się palić.
+010 | 2026-12-27 10:00 | Dwie pętle | Zaufanie znika po cichu. Wraca tak samo.
