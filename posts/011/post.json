@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Bez etykiet", "circle": true, "title": "„Jesteś chaotyczny”\nto nie informacja\nzwrotna.", "size": 74},
+  {"kicker": "Znasz to?", "title": "„Ty zawsze\nwszystko gubisz.”", "size": 62, "body": "Po takim zdaniu jeden się broni, drugi milknie. Żaden z nich nie wie, co dokładnie ma zrobić inaczej.", "note": "Etykieta mówi, jaki ktoś jest. Nie mówi, co zmienić."},
+  {"kicker": "Cztery kroki", "list": [["1", "Fakt: co się wydarzyło, bez oceny?"], ["2", "Wpływ: jaki miało to skutek dla pracy lub zespołu?"], ["3", "Oczekiwanie: co ma być następnym razem?"], ["4", "Wspólny plan: co pomoże to zrobić?"]], "note": "Wymaganie zostaje. Znika tylko ocena człowieka."},
+  {"kicker": "Jak to brzmi", "title": "Konkretnie\ni spokojnie.", "size": 64, "body": "„Raport przyszedł w środę, a termin był w poniedziałek. Klient czekał dwa dni. Następnym razem potrzebuję sygnału dzień wcześniej. Co ci w tym pomoże?”", "note": "Fakt, wpływ, oczekiwanie i pytanie. Cztery krótkie zdania."},
+  {"kicker": "Zamień słowa", "list": [["×", "„Zawsze” i „nigdy”"], ["✓", "„W tym tygodniu dwa razy”"], ["×", "„Jesteś nieodpowiedzialny”"], ["✓", "„Nie dostałem informacji o opóźnieniu”"], ["×", "„To przez twoje ADHD”"], ["✓", "„Co utrudniło to zadanie?”"]]},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Jaką etykietę\nsłyszałeś w pracy\nnajczęściej?", "size": 64, "body": "Napisz ją w komentarzu i spróbuj zamienić na jeden fakt.\nZapisz post przed następną trudną rozmową.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
