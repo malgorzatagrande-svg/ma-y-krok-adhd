@@ -12,5 +12,4 @@ NNN | data publikacji (Europe/Warsaw) | seria | tytuł
 008 | 2026-12-23 10:00 | Mapa tarcia | Nie „ja”. Gdzie trze?
 009 | 2026-12-25 10:00 | Kontrakt przewidywalności | Ustalcie zasady, zanim zacznie się palić.
 010 | 2026-12-27 10:00 | Dwie pętle | Zaufanie znika po cichu. Wraca tak samo.
-
 011 | 2026-12-29 10:00 | Informacja zwrotna bez etykiet | „Jesteś chaotyczny” to nie informacja zwrotna.
