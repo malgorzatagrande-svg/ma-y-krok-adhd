@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Gdzie pęka zadanie", "circle": true, "title": "Nie postanowienie.\nPierwszy krok.", "size": 74},
+  {"kicker": "Znasz to?", "title": "„Od stycznia będę\nzorganizowany.”", "size": 62, "body": "Brzmi dobrze 31 grudnia. Drugiego stycznia siadasz do biurka i nie wiesz, od czego właściwie zacząć.", "note": "To nie słaba wola. Takie postanowienie pęka na starcie, bo nie mówi, co zrobić."},
+  {"kicker": "Od postanowienia do kroku", "list": [["1", "Postanowienie: „Będę zorganizowany”."], ["2", "Zachowanie: „Rano zapisuję trzy zadania na dziś”."], ["3", "Pierwszy krok: „Kładę kartkę i długopis obok klawiatury”."]], "note": "Dobry pierwszy krok zajmuje dwie minuty i widać, że jest zrobiony."},
+  {"kicker": "Daj mu miejsce", "title": "Kiedy\nto zrobię?", "size": 64, "body": "Doczep krok do czegoś, co i tak robisz: „Gdy postawię kawę na biurku, zapiszę trzy zadania”.", "note": "Wtedy nie musisz o nim pamiętać. Przypomina ci kawa."},
+  {"kicker": "Próba na 7 dni", "list": [["1", "Wybierz jedną zmianę, nie pięć."], ["2", "Sprawdzaj ją przez tydzień, nie przez cały rok."], ["3", "Opuściłeś dzień? Wróć następnego, bez nadrabiania."], ["4", "Po tygodniu zdecyduj: zostaje, zmniejszam czy zmieniam."]], "note": "To próba, nie egzamin. Nie da się jej oblać."},
+  {"dark": true, "kicker": "Twoja kolej", "title": "Jaki będzie twój\npierwszy mały krok?", "size": 64, "body": "Napisz w komentarzu jedno zdanie:\n„Gdy…, zrobię…”.\nZapisz post na pierwszy dzień w pracy.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
