@@ -25,14 +25,36 @@ Uruchamiany codziennie przez zaplanowane zadanie. Kroki:
    Okładka ma automatycznie „przesuń →”, pozostałe slajdy kropki postępu.
    Render: `python3 template/render.py posts/NNN/post.json posts/NNN`.
    Obejrzyj każdy slajd (tekst nie może wychodzić poza kadr ani nachodzić na stopkę).
-   Podpis w `posts/NNN/caption.txt` (hook, 3–4 krótkie akapity, CTA, 8–10 hashtagów PL).
+   Podpis w `posts/NNN/caption.txt`:
+   - pierwsza linia: hook, w którym pada „ADHD” i temat (po tym Instagram i wyszukiwarka
+     rozpoznają, komu pokazać post),
+   - 2–3 krótkie akapity,
+   - jedno główne CTA. Na zmianę: „Wyślij to komuś, kto…” (udostępnienia najmocniej
+     pomagają dotrzeć do nowych osób), „Zapisz”, pytanie do komentarzy,
+   - **3–5 hashtagów, nigdy więcej** (limit Instagrama to 5): zawsze #adhd #adhddorosłych
+     #adhdwpracy plus 1–2 tematyczne.
 5. **Wypchnij** `posts/NNN/` na `main`. Sprawdź, że każdy
    `https://raw.githubusercontent.com/malgorzatagrande-svg/ma-y-krok-adhd/main/posts/NNN/slideK.jpg`
    zwraca 200.
 6. **Zaplanuj** `createScheduledPost`: blogId 8658961, providers instagram, type POST,
-   media = 6 URL-i raw, text = caption, autoPublish true, draft false,
+   media = 6 URL-i raw, mediaAltText = 6 krótkich opisów slajdów po polsku, text = caption, autoPublish true, draft false,
    publicationDate {dateTime, timezone: "Europe/Warsaw"}. Zweryfikuj `getScheduledPosts`.
 7. **Dopisz** linię do `posts/LOG.md` (NNN | data | seria | tytuł) i wypchnij.
+
+## Rolka raz w tygodniu (niedziela 18:00)
+Rolki najlepiej docierają do osób, które jeszcze nie obserwują profilu. Karuzele zostają co drugi dzień.
+Jeśli na najbliższą niedzielę nie ma zaplanowanej rolki i zostało do niej mniej niż 72 h:
+1. `reels/RNN/reel.json` jak `reels/R01/reel.json`: 4–5 scen, razem 12–18 s, jeden pomysł.
+   Pierwsza scena to haczyk, ostatnia „wyślij komuś” albo „obserwuj”. Forma męska.
+2. `python3 template/reel.py reels/RNN/reel.json reels/RNN`, obejrzyj klatkę z każdej sceny.
+3. Podpis według zasad wyżej. Wypchnij na `main`, sprawdź URL-e raw = 200.
+4. `createScheduledPost`: type REEL, showReelOnFeed true, media = [reel.mp4],
+   videoThumbnailUrl = cover.jpg, autoPublish true. Dopisz do `reels/LOG.md`.
+
+## Raz w tygodniu: co działa
+W niedzielę sprawdź w Metricool zasięg, udostępnienia, zapisy i nowych obserwujących dla każdego
+posta i rolki. Częściej wracaj do serii z najlepszym wynikiem. Jeśli zasięg dalej wynosi 0,
+napisz o tym wprost w podsumowaniu (to problem konta, nie treści).
 
 ## Serie (rotacja)
 1. Gdzie pęka zadanie (łańcuch wykonania, 9 etapów)
