@@ -1,0 +1,7 @@
+{"palette": "sage", "scenes": [
+ {"small": "ADHD w pracy", "big": "3 rzeczy, które wyglądają jak *lenistwo.*\nA nim nie są.", "sec": 3},
+ {"small": "Mail czeka na odpowiedź trzeci dzień.", "big": "Nie wiesz, od czego *zacząć.*", "sec": 3.5},
+ {"small": "Ruszasz dopiero dzień przed terminem.", "big": "Wcześniej brakowało *rozpędu,* nie chęci.", "sec": 3.5},
+ {"small": "Prawie gotowy raport leży od tygodnia.", "big": "Utknęło na *ostatnim kroku.*", "sec": 3.5},
+ {"small": "Znasz kogoś, kto ciągle słyszy „weź się w garść”?", "big": "*Wyślij mu to.*", "sec": 3.5}
+]}
