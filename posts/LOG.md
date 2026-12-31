@@ -14,3 +14,4 @@ NNN | data publikacji (Europe/Warsaw) | seria | tytuł
 010 | 2026-12-27 10:00 | Dwie pętle | Zaufanie znika po cichu. Wraca tak samo.
 011 | 2026-12-29 10:00 | Informacja zwrotna bez etykiet | „Jesteś chaotyczny” to nie informacja zwrotna.
 012 | 2026-12-31 10:00 | Gdzie pęka zadanie | Nie postanowienie. Pierwszy krok.
+013 | 2027-01-02 10:00 | Pauza przed „tak” | Już powiedziałeś „tak”? Możesz to jeszcze zmienić.
