@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Pauza przed „tak”", "circle": true, "title": "Już powiedziałeś „tak”?\nMożesz to jeszcze *zmienić.*", "size": 74},
+  {"kicker": "Znasz to?", "title": "Zgodziłeś się w sekundę. Teraz nie masz kiedy.", "size": 62, "body": "Więc milczysz i liczysz, że jakoś się zmieści. Termin się zbliża, a rozmowa robi się coraz trudniejsza.", "note": "Zmiana ustaleń to nie porażka. Najwięcej kosztuje cisza."},
+  {"kicker": "Najpierw policz", "list": [["1", "Wypisz wszystko, na co się zgodziłeś. Także drobiazgi z korytarza."], ["2", "Przy każdej rzeczy zapisz termin i ile realnie zajmie."], ["3", "Zaznacz to, co się nie zmieści. Od tego zacznij rozmowę."]], "note": "Na kartce widać to, czego głowa nie utrzyma naraz."},
+  {"kicker": "Potem napisz", "title": "Trzy zdania\nwystarczą:", "size": 62, "body": "„Zgodziłem się na raport do środy. Sprawdziłem i nie zdążę zrobić go dobrze. Mogę oddać całość w piątek albo samo podsumowanie w środę.”", "note": "Fakt, powód, dwie opcje. Bez długich przeprosin."},
+  {"kicker": "Co możesz zaproponować", "list": [["1", "Mniejszy zakres: najważniejsza część w terminie."], ["2", "Inny termin: konkretny dzień, nie „wkrótce”."], ["3", "Zamianę: „Zrobię to, jeśli odłożymy tamto”."], ["4", "Pomoc: ktoś przejmuje jeden fragment."]], "note": "Druga strona wybiera z opcji, zamiast gasić pożar."},
+  {"dark": true, "kicker": "Mały krok na dziś", "title": "Które „tak” trzeba poprawić?", "size": 64, "body": "Wybierz jedno i napisz te trzy zdania.\nZapisz post, żeby mieć wzór pod ręką.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
