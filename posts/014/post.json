@@ -1,0 +1,9 @@
+{"handle": "@maly.krok.adhd",
+ "slides": [
+  {"kicker": "Sygnał żółty", "title": "„Jeszcze zdążę”.\nSkąd *wiesz?*", "size": 78},
+  {"kicker": "Znasz to?", "title": "Termin jest w piątek. W środę wciąż czujesz, że jest czas.", "size": 62, "body": "Przy ADHD czas łatwo ocenić na wyczucie. A wyczucie często mówi „spokojnie”, aż nagle mówi „za późno”.", "note": "Nie musisz lepiej czuć czasu. Wystarczy, że ustawisz punkty kontrolne."},
+  {"kicker": "Zanim zaczniesz", "title": "Ustaw trzy punkty", "size": 62, "list": [["1", "Start: kiedy najpóźniej otwieram plik?"], ["2", "Połowa: co ma być gotowe w połowie czasu?"], ["3", "Ostatni dzwonek: do kiedy mogę jeszcze poprosić o pomoc?"]], "note": "Wpisz je do kalendarza z przypomnieniem, nie do pamięci."},
+  {"kicker": "Przykład", "title": "Raport na piątek", "size": 62, "list": [["1", "Poniedziałek, 10:00. Otwieram plik i wpisuję nagłówki."], ["2", "Środa, 12:00. Mam wszystkie dane i połowę tekstu."], ["3", "Czwartek, 10:00. Ostatnia chwila, żeby zmienić zakres."]], "note": "Konkretna godzina i konkretny efekt. Wtedy widać, czy się udało."},
+  {"kicker": "Gdy miniesz punkt", "title": "To jest twój\n*żółty sygnał.*", "size": 64, "body": "Nie czekaj, aż nadrobisz. Napisz od razu:\n„Miałem mieć dziś dane, a ich nie mam. Piątek jest zagrożony. Do jutra dam znać, co dalej”.", "note": "Sygnał to informacja o zadaniu, nie ocena ciebie."},
+  {"dark": true, "kicker": "Mały krok na dziś", "title": "Wybierz jedno zadanie i ustaw mu *połowę.*", "size": 64, "body": "Jeden dzień, jedna godzina, jeden efekt.\nWyślij ten post komuś, kto mówi „jeszcze zdążę”.", "note": "Obserwuj, jeśli chcesz więcej spokojnych narzędzi na ADHD w pracy."}
+ ]}
